@@ -1,0 +1,202 @@
+:root {
+    --yt-swatch-background-primary: #181818;
+    --yt-swatch-background-secondary: #202020;
+    --yt-swatch-background-tertiary: #303030;
+    --yt-swatch-background-quaternary: #383838;
+    --yt-swatch-background-modal: rgba(0, 0, 0, 0.9);
+    --yt-swatch-text-primary: #ffffff;
+    --yt-swatch-text-secondary: #e0e0e0;
+    --yt-swatch-text-tertiary: #b0b0b0;
+    --yt-swatch-text-quaternary: #808080;
+    --yt-swatch-text-link: #1e88e5;
+    --yt-swatch-divider: #444;
+    --yt-swatch-error: #ff0000;
+    --yt-swatch-warning: #ffab00;
+    --yt-swatch-success: #00c853;
+    --yt-swatch-info: #2979ff;
+}
+
+body {
+    background-color: var(--yt-swatch-background-primary) !important;
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+a {
+    color: var(--yt-swatch-text-link) !important;
+}
+
+.yt-icon {
+    fill: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-button {
+    background-color: var(--yt-swatch-background-secondary) !important;
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-button:hover {
+    background-color: var(--yt-swatch-background-tertiary) !important;
+}
+
+.yt-card {
+    background-color: var(--yt-swatch-background-quaternary) !important;
+    border-color: var(--yt-swatch-divider) !important;
+}
+
+.yt-tooltip {
+    background-color: var(--yt-swatch-background-modal) !important;
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-form-input {
+    background-color: var(--yt-swatch-background-secondary) !important;
+    color: var(--yt-swatch-text-primary) !important;
+    border-color: var(--yt-swatch-divider) !important;
+}
+
+.yt-form-input:focus {
+    border-color: var(--yt-swatch-text-link) !important;
+}
+
+.yt-alert {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: var(--yt-swatch-text-primary) !important;
+    border-color: var(--yt-swatch-divider) !important;
+}
+
+.yt-progress-bar {
+    background-color: var(--yt-swatch-background-tertiary) !important;
+}
+
+.yt-progress-bar .yt-progress-bar-fill {
+    background-color: var(--yt-swatch-success) !important;
+}
+
+.yt-video-primary-info-renderer {
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-video-secondary-info-renderer {
+    color: var(--yt-swatch-text-secondary) !important;
+}
+
+.yt-simple-endpoint {
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-simple-endpoint:hover {
+    color: var(--yt-swatch-text-link) !important;
+}
+
+.yt-playlist-panel {
+    background-color: var(--yt-swatch-background-secondary) !important;
+    border-color: var(--yt-swatch-divider) !important;
+}
+
+.yt-playlist-panel:hover {
+    background-color: var(--yt-swatch-background-tertiary) !important;
+}
+
+.yt-playlist-panel .yt-playlist-panel-title {
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-playlist-panel .yt-playlist-panel-description {
+    color: var(--yt-swatch-text-secondary) !important;
+}
+
+.yt-playlist-panel .yt-playlist-panel-count {
+    color: var(--yt-swatch-text-tertiary) !important;
+}
+
+.yt-playlist-panel .yt-playlist-panel-thumbnail {
+    border-color: var(--yt-swatch-divider) !important;
+}
+
+.yt-modal {
+    background-color: var(--yt-swatch-background-modal) !important;
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-modal-header {
+    border-bottom: 1px solid var(--yt-swatch-divider) !important;
+}
+
+.yt-modal-footer {
+    border-top: 1px solid var(--yt-swatch-divider) !important;
+}
+
+.yt-chip {
+    background-color: var(--yt-swatch-background-tertiary) !important;
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-chip:hover {
+    background-color: var(--yt-swatch-background-quaternary) !important;
+}
+
+.yt-badge {
+    background-color: var(--yt-swatch-error) !important;
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-badge-success {
+    background-color: var(--yt-swatch-success) !important;
+}
+
+.yt-badge-warning {
+    background-color: var(--yt-swatch-warning) !important;
+}
+
+.yt-badge-info {
+    background-color: var(--yt-swatch-info) !important;
+}
+
+.yt-table {
+    background-color: var(--yt-swatch-background-secondary) !important;
+    border-color: var(--yt-swatch-divider) !important;
+}
+
+.yt-table th {
+    background-color: var(--yt-swatch-background-tertiary) !important;
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-table td {
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-table tr:hover {
+    background-color: var(--yt-swatch-background-quaternary) !important;
+}
+
+.yt-pagination {
+    background-color: var(--yt-swatch-background-secondary) !important;
+    border-color: var(--yt-swatch-divider) !important;
+}
+
+.yt-pagination .yt-pagination-button {
+    background-color: var(--yt-swatch-background-tertiary) !important;
+    color: var(--yt-swatch-text-primary) !important;
+}
+
+.yt-pagination .yt-pagination-button:hover {
+    background-color: var(--yt-swatch-background-quaternary) !important;
+}
+
+.yt-tooltip {
+    background-color: rgba(0, 0, 0, 0.8) !important;
+    color: #fff !important;
+    border-radius: 4px !important;
+    padding: 8px !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+}
+
+.yt-tooltip:after {
+    border-top-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.yt-tooltip:before {
+    border-top-color: rgba(0, 0, 0, 0.8) !important;
+}

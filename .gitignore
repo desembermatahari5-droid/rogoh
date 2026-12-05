@@ -1,0 +1,75 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment files (contains secrets)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Video analysis outputs (large files, regenerated from scripts)
+visual_frames/
+visual_objects/
+visual_paddleocr/
+visual_tesseract/
+visual_text/
+transcription/
+scene_images/
+scenes.csv
+video_metadata.json
+downloads/
+
+# Model weights (large, can be downloaded)
+*.pt
+*.onnx
+*.weights
+
+# Video files (large)
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.temp
+junk_scan.txt
+
+# Backup files
+*.bak
+
+# Skill packages (external, managed separately)
+skill/
